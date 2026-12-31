@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08091b">
+
+    <title>Happy New Year 2027 | A Magical Celebration</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="fireworks"></canvas>
+    <div class="stars" id="stars"></div>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <nav class="navbar">
+        <a href="#" class="logo">✦ 2027</a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#wishes">Wishes</a>
+            <a href="#about">New Beginning</a>
+        </div>
+
+        <button class="music-btn" id="musicBtn">
+            ♫ <span>Music</span>
+        </button>
+    </nav>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    ✨ A NEW CHAPTER BEGINS ✨
+                </p>
+
+                <h1>Happy New Year</h1>
+
+                <div class="year">2027</div>
+
+                <p class="hero-description">
+                    New dreams. New hopes. New adventures.
+                    <br>
+                    Make every moment magical.
+                </p>
+
+                <!-- COUNTDOWN -->
+                <div class="countdown" id="countdown">
+
+                    <div class="time-box">
+                        <span id="days">00</span>
+                        <small>DAYS</small>
+                    </div>
+
+                    <div class="separator">:</div>
+
+                    <div class="time-box">
+                        <span id="hours">00</span>
+                        <small>HOURS</small>
+                    </div>
+
+                    <div class="separator">:</div>
+
+                    <div class="time-box">
+                        <span id="minutes">00</span>
+                        <small>MINUTES</small>
+                    </div>
+
+                    <div class="separator">:</div>
+
+                    <div class="time-box">
+                        <span id="seconds">00</span>
+                        <small>SECONDS</small>
+                    </div>
+
+                </div>
+
+                <p class="countdown-label" id="countdownLabel">
+                    COUNTING DOWN TO THE MAGIC
+                </p>
+
+                <button class="celebrate-btn" id="celebrateBtn">
+                    Celebrate Now <span>✦</span>
+                </button>
+
+            </div>
+
+            <div class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <div class="scroll-line"></div>
+            </div>
+
+        </section>
+
+        <!-- WISHES SECTION -->
+        <section class="wishes-section" id="wishes">
+
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE MAGIC FOR YOU</p>
+                <h2>Send a Special Wish</h2>
+                <p>Make someone's New Year a little more beautiful.</p>
+            </div>
+
+            <div class="wish-card">
+
+                <div class="wish-icon">🎁</div>
+
+                <h3>Create Your Wish</h3>
+
+                <input
+                    type="text"
+                    id="userName"
+                    placeholder="Enter your name..."
+                    maxlength="35"
+                >
+
+                <button id="wishBtn" class="celebrate-btn">
+                    Generate My Wish ✨
+                </button>
+
+                <div class="wish-result" id="wishResult">
+                    Your magical wish will appear here.
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- NEW BEGINNING SECTION -->
+        <section class="about-section" id="about">
+
+            <p class="eyebrow">365 NEW OPPORTUNITIES</p>
+
+            <h2>A New Beginning</h2>
+
+            <p class="about-text">
+                Leave behind what made you sad.
+                Carry forward what made you stronger.
+                Believe in your dreams, celebrate your journey,
+                and make 2027 a year worth remembering.
+            </p>
+
+            <div class="quote">
+                "Every new beginning comes from some other
+                beginning's end."
+            </div>
+
+            <div class="final-message">
+                <span>✦</span>
+                WISHING YOU AN AMAZING 2027
+                <span>✦</span>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with <span>♥</span> to welcome 2027</p>
+        <p>May your year be filled with endless possibilities.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
